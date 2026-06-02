@@ -1,0 +1,31 @@
+body{
+	background-color:black;
+}
+h2{
+	display: flex;
+	justify-content: center;
+	background-color: grey;
+	color: yellow;
+}
+h1{
+	display: flex;
+	justify-content: center;
+	background-color: grey;
+	color-white;
+}
+
+p, li{
+
+color: white;
+} 
+
+p {
+
+color: white;
+} 
+
+p {
+
+color: white;
+} 
+
